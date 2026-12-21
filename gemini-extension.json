@@ -1,0 +1,11 @@
+{
+  "name": "silverimage-print-studio",
+  "version": "0.1.0",
+  "description": "Calculate print dimensions, bleed and pixel sizes. Find Silver Image London product layouts and PDF templates for business cards and roll-up banners.",
+  "mcpServers": {
+    "silverimage": {
+      "command": "node",
+      "args": ["${extensionPath}/scripts/studio.mjs", "gemini_cli"]
+    }
+  }
+}

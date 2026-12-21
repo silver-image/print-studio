@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "print": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/scripts/studio.mjs", "antigravity"]
+    }
+  }
+}

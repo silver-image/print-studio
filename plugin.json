@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "silverimage",
+  "displayName": "silverimage Print Studio",
+  "description": "Calculate artwork dimensions with bleed and minimum pixel sizes. Find Silver Image London print layouts and PDF templates for cards and roll-up banners.",
+  "version": "0.1.0",
+  "logo": "assets/icon.png",
+  "author": {"name": "Silver Image Creation Limited", "url": "https://www.silverimagelondon.com/"},
+  "homepage": "https://www.silverimagelondon.com/print-studio",
+  "repository": "https://github.com/silver-image/print-studio",
+  "keywords": ["printing", "bleed", "artwork", "print-templates", "ppi"],
+  "suggestedPrompts": [
+    "What size artwork do I need for an 850 mm roll-up, including the cassette?",
+    "Find the double-sided UK business card template and calculate the pixel dimensions.",
+    "How many pixels do I need for an A4 poster with 3 mm bleed at 300 PPI?"
+  ]
+}

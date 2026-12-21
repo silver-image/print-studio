@@ -1,0 +1,474 @@
+{
+  "a-board": {
+    "title": "A-board",
+    "width": 594,
+    "height": 841,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "booklet-cover": {
+    "title": "Booklet cover",
+    "width": 148,
+    "height": 210,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "brochure-cover": {
+    "title": "Brochure cover",
+    "width": 210,
+    "height": 297,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "business-cards": {
+    "title": "Business cards",
+    "width": 85,
+    "height": 55,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "canvas-face": {
+    "title": "Canvas face",
+    "referenceMm": [
+      600,
+      400
+    ],
+    "referenceLabel": "600 × 400 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "certificate": {
+    "title": "Certificate",
+    "width": 297,
+    "height": 210,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "confidential-document": {
+    "title": "Confidential document",
+    "referenceMm": [
+      210,
+      297
+    ],
+    "referenceLabel": "210 × 297 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "construction-hoarding": {
+    "title": "Construction hoarding",
+    "referenceMm": [
+      6000,
+      2440
+    ],
+    "referenceLabel": "6000 × 2440 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "corporate-invitation": {
+    "title": "Corporate invitation",
+    "width": 105,
+    "height": 148,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "correx-sign": {
+    "title": "Correx sign",
+    "width": 594,
+    "height": 420,
+    "bleed": 5,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "custom-rectangular-print": {
+    "title": "Custom rectangular print",
+    "width": 210,
+    "height": 297,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "dibond-sign": {
+    "title": "Dibond sign",
+    "width": 841,
+    "height": 594,
+    "bleed": 5,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "document": {
+    "title": "Document",
+    "referenceMm": [
+      210,
+      297
+    ],
+    "referenceLabel": "210 × 297 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "event-wristband": {
+    "title": "Event wristband",
+    "referenceMm": [
+      265,
+      18
+    ],
+    "referenceLabel": "265 × 18 mm wristband",
+    "guidance": "Keep text and logos in the 141.6 × 16 mm safe area, starting 35.2 mm from the fastening end."
+  },
+  "exhibition-panel": {
+    "title": "Exhibition panel",
+    "referenceMm": [
+      1000,
+      2000
+    ],
+    "referenceLabel": "1000 × 2000 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "fabric-pop-up-display-10-m": {
+    "title": "Fabric pop-up display 10 m",
+    "referenceMm": [
+      9900,
+      2380
+    ],
+    "referenceLabel": "9900 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "fabric-pop-up-display-2-m": {
+    "title": "Fabric pop-up display 2 m",
+    "referenceMm": [
+      2000,
+      2380
+    ],
+    "referenceLabel": "2000 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "fabric-pop-up-display-2-4-m": {
+    "title": "Fabric pop-up display 2.4 m",
+    "referenceMm": [
+      2350,
+      2380
+    ],
+    "referenceLabel": "2350 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "fabric-pop-up-display-3-m": {
+    "title": "Fabric pop-up display 3 m",
+    "referenceMm": [
+      2950,
+      2380
+    ],
+    "referenceLabel": "2950 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "fabric-pop-up-display-4-m": {
+    "title": "Fabric pop-up display 4 m",
+    "referenceMm": [
+      3950,
+      2380
+    ],
+    "referenceLabel": "3950 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "fabric-pop-up-display-5-m": {
+    "title": "Fabric pop-up display 5 m",
+    "referenceMm": [
+      4950,
+      2380
+    ],
+    "referenceLabel": "4950 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "fabric-pop-up-display-6-m": {
+    "title": "Fabric pop-up display 6 m",
+    "referenceMm": [
+      5950,
+      2380
+    ],
+    "referenceLabel": "5950 × 2380 mm assembled",
+    "guidance": "Use the artwork template for this frame. The front dimensions exclude finishing allowances."
+  },
+  "feather-flag": {
+    "title": "Feather flag",
+    "referenceMm": [
+      700,
+      2600
+    ],
+    "referenceLabel": "700 × 2600 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "floor-graphic": {
+    "title": "Floor graphic",
+    "referenceMm": [
+      900,
+      900
+    ],
+    "referenceLabel": "900 × 900 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "flyer": {
+    "title": "Flyer",
+    "width": 148,
+    "height": 210,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "foam-board": {
+    "title": "Foam board",
+    "width": 420,
+    "height": 594,
+    "bleed": 5,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "framed-poster-a0": {
+    "title": "Framed poster A0",
+    "width": 841,
+    "height": 1189,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "framed-poster-a1": {
+    "title": "Framed poster A1",
+    "width": 594,
+    "height": 841,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "framed-poster-a2": {
+    "title": "Framed poster A2",
+    "width": 420,
+    "height": 594,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "framed-poster-a3": {
+    "title": "Framed poster A3",
+    "width": 297,
+    "height": 420,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "framed-poster-a4": {
+    "title": "Framed poster A4",
+    "width": 210,
+    "height": 297,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "id-badge": {
+    "title": "ID badge",
+    "width": 86,
+    "height": 54,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "large-format-print": {
+    "title": "Large format print",
+    "width": 841,
+    "height": 1189,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "menu": {
+    "title": "Menu",
+    "width": 210,
+    "height": 297,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "order-of-service": {
+    "title": "Order of service",
+    "width": 148,
+    "height": 210,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "pvc-banner": {
+    "title": "PVC banner",
+    "width": 2000,
+    "height": 1000,
+    "bleed": 5,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "perfect-bound-book": {
+    "title": "Perfect bound book",
+    "referenceMm": [
+      148,
+      210
+    ],
+    "referenceLabel": "148 × 210 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "place-card": {
+    "title": "Place card",
+    "width": 85,
+    "height": 55,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "printed-tablecloth": {
+    "title": "Printed tablecloth",
+    "referenceMm": [
+      2600,
+      1500
+    ],
+    "referenceLabel": "2600 × 1500 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "roll-up-banner-800": {
+    "title": "Roll-up banner",
+    "width": 800,
+    "height": 2000,
+    "bleed": 5,
+    "bottom": 30,
+    "ppi": 150
+  },
+  "roll-up-banner-850": {
+    "title": "Roll-up banner",
+    "width": 850,
+    "height": 2000,
+    "bleed": 5,
+    "bottom": 30,
+    "ppi": 150
+  },
+  "roll-up-banner-1000": {
+    "title": "Roll-up banner",
+    "width": 1000,
+    "height": 2000,
+    "bleed": 5,
+    "bottom": 30,
+    "ppi": 150
+  },
+  "roll-up-banner-1200": {
+    "title": "Roll-up banner",
+    "width": 1200,
+    "height": 2000,
+    "bleed": 5,
+    "bottom": 30,
+    "ppi": 150
+  },
+  "roll-up-banner-1500": {
+    "title": "Roll-up banner",
+    "width": 1500,
+    "height": 2000,
+    "bleed": 5,
+    "bottom": 30,
+    "ppi": 150
+  },
+  "safety-sign": {
+    "title": "Safety sign",
+    "width": 297,
+    "height": 420,
+    "bleed": 5,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "script": {
+    "title": "Script",
+    "referenceMm": [
+      210,
+      297
+    ],
+    "referenceLabel": "210 × 297 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "shop-fascia": {
+    "title": "Shop fascia",
+    "referenceMm": [
+      3000,
+      750
+    ],
+    "referenceLabel": "3000 × 750 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "sticker": {
+    "title": "Sticker",
+    "referenceMm": [
+      80,
+      80
+    ],
+    "referenceLabel": "80 × 80 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "strut-card": {
+    "title": "Strut card",
+    "width": 210,
+    "height": 297,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "table-plan": {
+    "title": "Table plan",
+    "width": 594,
+    "height": 841,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 150
+  },
+  "vehicle-door-graphic": {
+    "title": "Vehicle door graphic",
+    "referenceMm": [
+      800,
+      480
+    ],
+    "referenceLabel": "800 × 480 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "vinyl-graphic": {
+    "title": "Vinyl graphic",
+    "referenceMm": [
+      900,
+      600
+    ],
+    "referenceLabel": "900 × 600 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "wall-graphic": {
+    "title": "Wall graphic",
+    "referenceMm": [
+      2400,
+      2200
+    ],
+    "referenceLabel": "2400 × 2200 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "wayfinding-sign": {
+    "title": "Wayfinding sign",
+    "width": 600,
+    "height": 200,
+    "bleed": 5,
+    "bottom": 0,
+    "ppi": 300
+  },
+  "window-vinyl": {
+    "title": "Window vinyl",
+    "referenceMm": [
+      1000,
+      1200
+    ],
+    "referenceLabel": "1000 × 1200 mm example",
+    "guidance": "This preview illustrates placement. Check the exact size and finishing requirements for your job before making a print file."
+  },
+  "wire-bound-document": {
+    "title": "Wire-bound document",
+    "width": 210,
+    "height": 297,
+    "bleed": 3,
+    "bottom": 0,
+    "ppi": 300
+  }
+}
