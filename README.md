@@ -4,6 +4,22 @@ What size file should you send for an 850 mm roll-up? The visible panel is **850
 
 Use this free [Silver Image London](https://www.silverimagelondon.com/) extension in Gemini CLI or Antigravity to check artwork sizes, find PDF templates and get the minimum pixel dimensions for print. The three read-only tools run locally. For a visual preview or an approval proof, open [silverimage Print Studio](https://www.silverimagelondon.com/print-studio) in a browser.
 
+## Download the Print Pack
+
+[Download the free Print Pack (ZIP, 24 KB)](https://www.silverimagelondon.com/public/downloads/silverimage-print-pack.zip?v=1) or read the [Print Pack guide](https://www.silverimagelondon.com/print-studio#print-pack). Extract the ZIP and open `START-HERE.html`. It includes eight full-size PDF templates for UK and US business cards and five widths of roll-up banner, plus seven PNG masks for extending backgrounds. Keep the masks out of the print file.
+
+## Connect a remote MCP client
+
+If your assistant supports Streamable HTTP, add this server URL to its MCP settings.
+
+```text
+https://www.silverimagelondon.com/mcp
+```
+
+No API key is required. Try `list_formats` with the query `roll-ups`, then call `print_template` with `roll-up-banner-850`. For a custom rectangular print, use `calculate_bleed`. The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.silverimagelondon%2Fprint-studio/versions/latest) lists the endpoint and current version.
+
+Remote calls send the search terms, product keys or dimensions to Silver Image London through Cloudflare. Use only print specifications and keep personal information and artwork private. Choose either this remote connection or the local installation below to avoid duplicate tools.
+
 ## Install
 
 Install [Node.js](https://nodejs.org/) 22.13 or later and make sure `node` is on your PATH. The extension includes the compiled MCP server. You do not need an API key, a Silver Image account or an npm install.
