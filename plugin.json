@@ -3,7 +3,7 @@
   "name": "silverimage",
   "displayName": "silverimage Print Studio",
   "description": "Calculate artwork dimensions with bleed and minimum pixel sizes. Find Silver Image London print layouts and PDF templates for cards and roll-up banners.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "logo": "assets/icon.png",
   "author": {"name": "Silver Image Creation Limited", "url": "https://www.silverimagelondon.com/"},
   "homepage": "https://www.silverimagelondon.com/print-studio",

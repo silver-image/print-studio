@@ -69,22 +69,27 @@ function reply(data) {
   return {content:[{type:'text',text:lines.join('\n')}],structuredContent:data}
 }
 export function makeServer() {
-  const server=new McpServer({name:'silverimage-print-tools',version:'0.1.0'})
+  const server=new McpServer({name:'silverimage-print-tools',version:'0.1.1'})
   server.registerTool('list_formats',{
     title:'Find print formats',
     description:'Search by English name or width, e.g. roll-ups, business cards or 850. Omit query for all formats. Dimensions are visible or reference sizes. Pass the selected format to print_template.',
-    annotations,inputSchema:z.strictObject({query:z.string().trim().min(1).max(80).optional()}),
+    annotations,inputSchema:z.strictObject({query:z.string().trim().min(1).max(80).optional().describe('English product name or dimension in mm, for example roll-up or 850. Omit to list all formats.')}),
     outputSchema:z.strictObject({matches:z.array(summary)})
   },({query})=>list(query||''))
   server.registerTool('print_template',{
     title:'Find a Silver Image print template',
     description:'Look up a Silver Image product and its Print Studio link. Use business-cards for UK single-sided. Ask for the format if unclear. For reference-only items quote the guidance and never infer a production size. For custom dimensions use calculate_bleed.',
-    annotations,outputSchema:result,inputSchema:z.strictObject({format:z.enum(accepted)})
+    annotations,outputSchema:result,inputSchema:z.strictObject({format:z.enum(accepted).describe('Product key returned by list_formats, for example roll-up-banner-850 or uk-card-double.')})
   },({format})=>reply(product(aliases[format]??format)))
   server.registerTool('calculate_bleed',{
     title:'Calculate print bleed',
     description:'Calculate a flat rectangular sheet and pixel margins. Supply dimensions and per-edge bleed in mm to 2 decimals and a target PPI. Excludes stands, folds and finishing allowances.',
-    annotations,outputSchema:sheet,inputSchema:z.strictObject({width:z.number().min(.01).max(100000),height:z.number().min(.01).max(100000),bleed:z.number().min(0).max(100),ppi:z.number().int().min(1).max(2400)})
+    annotations,outputSchema:sheet,inputSchema:z.strictObject({
+      width:z.number().min(.01).max(100000).describe('Finished width in mm before adding bleed, for example 210 for portrait A4. Up to two decimal places.'),
+      height:z.number().min(.01).max(100000).describe('Finished height in mm before adding bleed, for example 297 for portrait A4. Up to two decimal places.'),
+      bleed:z.number().min(0).max(100).describe('Bleed in mm on each edge, up to two decimal places. A value of 3 adds 6 mm to both width and height.'),
+      ppi:z.number().int().min(1).max(2400).describe('Target resolution in pixels per inch at print size, for example 300 for a business card. Use a whole number.')
+    })
   },(args)=>reply(bleedPlan(args)))
   return server
 }

@@ -18,6 +18,13 @@ for(const [mode,manifest,placeholder] of [
     await client.connect(new StdioClientTransport({command:process.execPath,args}))
     const {tools}=await client.listTools()
     assert.equal(tools.length,3)
+    const inputs={list_formats:['query'],print_template:['format'],calculate_bleed:['width','height','bleed','ppi']}
+    for (const {name,inputSchema} of tools) {
+      assert.deepEqual(Object.keys(inputSchema.properties).sort(),inputs[name].sort())
+      for (const [field,schema] of Object.entries(inputSchema.properties)) {
+        assert.ok(schema.description?.trim().length>20,name+'.'+field)
+      }
+    }
     for (const t of tools) assert.equal(t.outputSchema.type,'object')
     const list=async query=>(await client.callTool({name:'list_formats',arguments:query?{query}:{}})).structuredContent.matches
     assert.equal((await list('roll-ups')).length,5)

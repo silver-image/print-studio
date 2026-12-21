@@ -37318,12 +37318,12 @@ function reply(data) {
   return { content: [{ type: "text", text: lines.join("\n") }], structuredContent: data };
 }
 function makeServer() {
-  const server = new McpServer({ name: "silverimage-print-tools", version: "0.1.0" });
+  const server = new McpServer({ name: "silverimage-print-tools", version: "0.1.1" });
   server.registerTool("list_formats", {
     title: "Find print formats",
     description: "Search by English name or width, e.g. roll-ups, business cards or 850. Omit query for all formats. Dimensions are visible or reference sizes. Pass the selected format to print_template.",
     annotations,
-    inputSchema: external_exports.strictObject({ query: external_exports.string().trim().min(1).max(80).optional() }),
+    inputSchema: external_exports.strictObject({ query: external_exports.string().trim().min(1).max(80).optional().describe("English product name or dimension in mm, for example roll-up or 850. Omit to list all formats.") }),
     outputSchema: external_exports.strictObject({ matches: external_exports.array(summary) })
   }, ({ query }) => list(query || ""));
   server.registerTool("print_template", {
@@ -37331,14 +37331,19 @@ function makeServer() {
     description: "Look up a Silver Image product and its Print Studio link. Use business-cards for UK single-sided. Ask for the format if unclear. For reference-only items quote the guidance and never infer a production size. For custom dimensions use calculate_bleed.",
     annotations,
     outputSchema: result,
-    inputSchema: external_exports.strictObject({ format: external_exports.enum(accepted) })
+    inputSchema: external_exports.strictObject({ format: external_exports.enum(accepted).describe("Product key returned by list_formats, for example roll-up-banner-850 or uk-card-double.") })
   }, ({ format }) => reply(product(aliases[format] ?? format)));
   server.registerTool("calculate_bleed", {
     title: "Calculate print bleed",
     description: "Calculate a flat rectangular sheet and pixel margins. Supply dimensions and per-edge bleed in mm to 2 decimals and a target PPI. Excludes stands, folds and finishing allowances.",
     annotations,
     outputSchema: sheet,
-    inputSchema: external_exports.strictObject({ width: external_exports.number().min(0.01).max(1e5), height: external_exports.number().min(0.01).max(1e5), bleed: external_exports.number().min(0).max(100), ppi: external_exports.number().int().min(1).max(2400) })
+    inputSchema: external_exports.strictObject({
+      width: external_exports.number().min(0.01).max(1e5).describe("Finished width in mm before adding bleed, for example 210 for portrait A4. Up to two decimal places."),
+      height: external_exports.number().min(0.01).max(1e5).describe("Finished height in mm before adding bleed, for example 297 for portrait A4. Up to two decimal places."),
+      bleed: external_exports.number().min(0).max(100).describe("Bleed in mm on each edge, up to two decimal places. A value of 3 adds 6 mm to both width and height."),
+      ppi: external_exports.number().int().min(1).max(2400).describe("Target resolution in pixels per inch at print size, for example 300 for a business card. Use a whole number.")
+    })
   }, (args) => reply(bleedPlan(args)));
   return server;
 }
