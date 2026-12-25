@@ -1,5 +1,7 @@
 # silverimage Print Studio
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/silver-image-print-studio-w2t64a?v=cbd3ec16401a86add8ad083b1d1342ee)](https://m8ven.ai/mcp/silver-image-print-studio-w2t64a?s=readme&mp=tqltk0.Bwg7uTDmpChvhqM04I7RYt)
+
 What size file should you send for an 850 mm roll-up? The visible panel is **850 × 2000 mm**. Add 5 mm of bleed on each edge and 30 mm below the panel for the cassette. The artwork comes to **860 × 2040 mm**.
 
 Use this free [Silver Image London](https://www.silverimagelondon.com/) extension in Gemini CLI or Antigravity to check artwork sizes, find PDF templates and get the minimum pixel dimensions for print. The three read-only tools run locally. For a visual preview or an approval proof, open [silverimage Print Studio](https://www.silverimagelondon.com/print-studio) in a browser.
@@ -79,3 +81,7 @@ For help, email [Silver Image London](mailto:info@silverimagelondon.com) with th
 With the source checkout, run `npm ci --ignore-scripts`, then `npm run build` and `npm test`. The tests start both packaged configurations and check the catalogue, reference layouts, pixel rounding and invalid inputs. See [third-party notices](THIRD-PARTY-NOTICES.txt).
 
 Published by Silver Image Creation Limited.
+
+## Licence
+
+Silver Image Print Studio is free to use, including for business purposes. See the [licence](LICENSE) for permissions and restrictions. Third-party components retain their [own licences](THIRD-PARTY-NOTICES.txt).
